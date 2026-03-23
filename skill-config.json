@@ -1,0 +1,22 @@
+{
+  "name": "wso2-mi-troubleshooting",
+  "description": "Troubleshooting skill for WSO2 Micro Integrator - focuses on Management API auth, server issues, and common errors",
+  "tools": [
+    {
+      "name": "mi_diagnose_auth",
+      "description": "Diagnose Management API 401/403 authentication issues"
+    },
+    {
+      "name": "mi_check_logs",
+      "description": "Extract and analyze WSO2 MI server logs"
+    },
+    {
+      "name": "mi_test_endpoint",
+      "description": "Test MI endpoints (health, management API, etc)"
+    },
+    {
+      "name": "mi_get_config",
+      "description": "Retrieve and analyze MI configuration files"
+    }
+  ]
+}
